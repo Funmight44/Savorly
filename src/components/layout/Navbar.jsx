@@ -15,8 +15,8 @@ function Navbar() {
     <header className="topbar">
       <div className="nav-wrap">
         <NavLink className="brand" to="/" onClick={closeMenu}>
-          <span className="brand-mark">s</span>
-          Savorly<span className="brand-dot">.</span>
+          <span className="brand-mark">C</span>
+          CulinaryNest<span className="brand-dot">.</span>
         </NavLink>
         <button
           className="menu-toggle"

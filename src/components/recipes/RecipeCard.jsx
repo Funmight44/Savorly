@@ -21,7 +21,7 @@ function RecipeCard({ recipe, saved, onBookmark }) {
       </Link>
       <div className="recipe-info">
         <p className="recipe-publisher">
-          {recipe.publisher || 'From the Savorly kitchen'}
+          {recipe.publisher || 'From the CulinaryNest kitchen'}
         </p>
         <Link className="recipe-title" to={`/recipes/${recipe.id}`}>
           {recipe.title}

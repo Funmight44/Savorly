@@ -5,8 +5,8 @@ function Footer() {
     <footer className="footer">
       <div className="footer-inner">
         <Link className="brand footer-brand" to="/">
-          <span className="brand-mark">s</span>
-          Savorly<span className="brand-dot">.</span>
+          <span className="brand-mark">C</span>
+          CulinaryNest<span className="brand-dot">.</span>
         </Link>
         <p>A little inspiration for the everyday table.</p>
         <div className="footer-links">

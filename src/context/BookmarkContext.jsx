@@ -3,7 +3,7 @@ import { BookmarkContext } from './bookmarkContextValue.js'
 
 function readBookmarks() {
   try {
-    return JSON.parse(localStorage.getItem('savorly-bookmarks') || '[]')
+    return JSON.parse(localStorage.getItem('culinarynest-bookmarks') || '[]')
   } catch {
     return []
   }
@@ -13,7 +13,7 @@ export function BookmarkProvider({ children }) {
   const [bookmarks, setBookmarks] = useState(readBookmarks)
 
   useEffect(() => {
-    localStorage.setItem('savorly-bookmarks', JSON.stringify(bookmarks))
+    localStorage.setItem('culinarynest-bookmarks', JSON.stringify(bookmarks))
   }, [bookmarks])
 
   const value = useMemo(() => ({

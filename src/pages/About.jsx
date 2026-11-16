@@ -12,7 +12,7 @@ function About() {
         <p className="eyebrow">A TABLE FOR EVERYONE</p>
         <h1>Good food makes<br /><em>room for everyone.</em></h1>
         <p>
-          Savorly is here for the everyday cooks, the curious tasters, and everyone
+          CulinaryNest is here for the everyday cooks, the curious tasters, and everyone
           who believes a meal can turn an ordinary day into something worth remembering.
         </p>
         <p>
